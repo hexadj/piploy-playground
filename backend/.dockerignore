@@ -1,0 +1,9 @@
+.git
+.gitignore
+var/cache
+var/log
+vendor
+tests
+.phpunit.cache
+.env.local
+.env.*.local

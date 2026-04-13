@@ -1,0 +1,53 @@
+# Workspace tooling
+.cursor/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*.sw?
+*.tmp
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment overrides
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Frontend (Vue / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+frontend/.vite/
+frontend/*.local
+frontend/.vscode/*
+!frontend/.vscode/extensions.json
+
+# Backend (Symfony / PHP)
+backend/vendor/
+backend/var/
+backend/.phpunit.cache/
+backend/phpunit.xml
+backend/.env.local
+backend/.env.local.php
+backend/.env.*.local
+backend/config/secrets/prod/prod.decrypt.private.php
+backend/public/bundles/

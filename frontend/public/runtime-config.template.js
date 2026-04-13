@@ -1,0 +1,3 @@
+window.__APP_CONFIG__ = {
+  PLAYGROUND_TITLE: "${PLAYGROUND_TITLE}",
+}
